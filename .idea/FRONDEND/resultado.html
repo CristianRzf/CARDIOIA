@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CardioIA - Resultado de Evaluación</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .result-summary {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 0.5rem;
+        }
+        .result-level {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #555;
+            background-color: #e0e0e0;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+        }
+        .progress-container {
+            width: 100%;
+            background-color: #e0e0e0;
+            border-radius: 30px;
+            margin-bottom: 0.5rem;
+        }
+        .progress-bar {
+            height: 20px;
+            width: 0%; /* JS cambiará esto */
+            background-color: #8B0000; /* Rojo oscuro */
+            border-radius: 30px;
+            transition: width 1s ease-in-out;
+        }
+        .probability-text {
+            text-align: right;
+            font-size: 1.1rem;
+            font-weight: bold;
+        }
+        .factors-list {
+            list-style: none;
+            padding: 0;
+            margin-top: 1.5rem;
+        }
+        .factors-list li {
+            font-size: 1rem;
+            padding: 0.8rem 1rem;
+            border: 2px solid #8B0000;
+            border-radius: 25px;
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo"><span>CardioIA</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">INICIO</a></li>
+                <li><a href="nosotros.html">NOSOTROS</a></li>
+                <li><a href="evaluacion.html">EVALUACION</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="content-page">
+        <h2>RESULTADO</h2>
+
+        <div class="result-summary">
+            <span>Probabilidad Estimada</span>
+            <span id="result-level" class="result-level">Cargando...</span>
+        </div>
+
+        <div class="progress-container">
+            <div id="progress-bar" class="progress-bar"></div>
+        </div>
+        
+        <p id="percentage" class="probability-text">0%</p>
+
+        <h3 style="margin-top: 2.5rem;">FACTORES QUE INFLUYERON</h3>
+
+        <ul id="factors-list" class="factors-list">
+            </ul>
+    </main>
+
+    <footer>
+        <nav class="navbar">
+            <a href="index.html" class="logo"><span>CardioIA</span></a>
+          
+        </nav>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

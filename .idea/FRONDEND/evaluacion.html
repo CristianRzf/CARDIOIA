@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CardioIA - Evaluación de Riesgo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo"><span>CardioIA</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">INICIO</a></li>
+                <li><a href="nosotros.html">NOSOTROS</a></li>
+                <li><a href="evaluacion.html">EVALUACION</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="content-page">
+
+        <div id="consent-screen" style="text-align: center; max-width: 600px; margin: 0 auto;">
+            <p style="line-height: 1.6; margin-bottom: 1rem;">
+                En CardioIA protegemos tu información. Los datos que ingreses se usarán únicamente para
+                analizar el riesgo de enfermedades cardíacas mediante inteligencia artificial, con fines
+                educativos y preventivos.
+            </p>
+            <p style="line-height: 1.6; margin-bottom: 2rem;">
+                No compartimos tu información con terceros y cumplimos con la Ley 1581 de 2012 y el Decreto
+                1377 de 2013 sobre protección de datos personales.
+                Al hacer clic en "Acepto", autorizas el tratamiento de tus datos conforme a esta política.
+            </p>
+            <div class="form-buttons">
+                <button id="btn-acepto" class="btn btn-submit">ACEPTO</button>
+                <button id="btn-no-acepto" class="btn btn-clear">NO ACEPTO</button>
+            </div>
+        </div>
+
+        <div id="form-screen" style="display: none;">
+            <h2>EVALUACION DE RIESGO</h2>
+
+            <form class="evaluation-form" id="risk-form">
+                
+                <div class="form-container">
+                    <div class="form-group">
+                        <label for="edad">Edad</label>
+                        <input type="number" id="edad" name="edad" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="sexo">Sexo</label>
+                        <input type="text" id="sexo" name="sexo" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="presion_arterial">Presion Arterial en reposo</label>
+                        <input type="number" id="presion_arterial" name="presion_arterial" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="colesterol">Colesterol serico</label>
+                        <input type="number" id="colesterol" name="colesterol" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="frecuencia_cardiaca">Frecuencia Cardiaca Maxima</label>
+                        <input type="number" id="frecuencia_cardiaca" name="frecuencia_cardiaca" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="oldpeak">Despresion del ST(oldpeak)</label>
+                        <input type="text" id="oldpeak" name="oldpeak" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="glucosa">Glucosa en ayunas > 120 mg/dl (fbs)</label>
+                        <input type="text" id="glucosa" name="glucosa" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="angina">Angina Inducida por ejercicio</label>
+                        <input type="text" id="angina" name="angina" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="dolor_toracico">Dolor Toracico (cp)</label>
+                        <input type="text" id="dolor_toracico" name="dolor_toracico" required>
+                    </div>
+                </div>
+
+                <div class="form-buttons">
+                    <button type="submit" class="btn btn-submit">CALCULAR RIESGO</button>
+                    <button type="reset" class="btn btn-clear">LIMPIAR</button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <nav class="navbar">
+            <a href="index.html" class="logo"><span>CardioIA</span></a>
+         
+        </nav>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
